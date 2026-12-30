@@ -1,0 +1,16 @@
+name: Camp Verify
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository is ready
+        run: |
+          echo "GitHub Actions is working!"
+          ls -la
